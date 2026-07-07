@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Sathsara! 👋
 
-<!--
-**sathsaraliyanaarachchi/sathsaraliyanaarachchi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A highly motivated **Biomedical Science** undergraduate with a strong academic background, transitioning into the world of **Bioinformatics and Computational Biology**. 
 
-Here are some ideas to get you started:
+I am passionate about moving beyond traditional laboratory routines to leverage data-driven solutions for biological problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 About Me:
+- 🎓 **Academic Background:** BSc (Hons) in Biomedical Science
+- 🧪 **Experience:** Clinical Laboratory Diagnostics & Molecular Workflows
+- 🐍 **Current Focus:** Mastering the basics of Python; currently exploring biological data manipulation and sequence analysis.
+- 🌍 **Interests:** Bioinformatics, Molecular biology, Genomics and Genetics, and Academic Research.
+- 🗣️ **Languages:** English, Sinhala, and self-learning Spanish and Italian 
+
+### 🛠️ Tech Stack & Tools:
+- **Domain:** Bioinformatics,Computational Biology,Molecular Biology, Genetics
+- **Programming:** Python (Core Fundamentals)
+- **Environment:** Google Colab, Git & GitHub
+
+### 📈 What I'm working on:
+Building a portfolio of Python scripts dedicated to biological data filtering and genomic analysis as I prepare for my Master's journey.
